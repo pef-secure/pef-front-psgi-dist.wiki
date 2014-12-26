@@ -1,1 +1,5 @@
-Welcome to the pef-front-psgi-dist wiki!
+Effective Perl Web-framework PEF::Front
+======
+
+* [[Введение|Цели и Причины]]
+* [[Конфигурирование фреймворка|Конфигурирование]]
